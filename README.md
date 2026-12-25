@@ -1,3 +1,9 @@
+## [🔭 Open Discovery Dashboard ↗](https://rapidshadow03.github.io/RapidShadow03/)
+
+**Trending** · **Most starred** · **Rising projects** · **Engineering topics** · **Search**
+
+---
+
 # RapidShadow03
 
 I like building things that can sense the world and move in it. Right now I’m exploring how mechanical design, electronics and code fit together.
